@@ -1,0 +1,52 @@
+{"products": [
+  {
+    "id": "1",
+    "image": "https://images.uzum.uz/d4icgg5sp2tr82i6ibk0/t_product_540_high.jpg",
+    "price": "276 210 so'm",
+    "title": "Macbook Air 2020 uchun WIWU noutbuk g'ilofi, 14 va 16 dyuym, minimalist dizayn, sumka",
+    "info": "Ko'p cho'ntakli old bo'lim - raqamli gadjetlar va kabellar uchun. 2. Noutbukning individual bo'limi yumshoq fux mo'ynasi bilan qoplangan.",
+    "quantity": 9,
+    "size": ["14 dyuym", "16 dyuym"],
+    "coolor": "Qora"
+  },
+  {
+    "id": "2",
+    "image": "https://images.uzum.uz/d41ifumj76ol453dfjn0/original.jpg",
+    "price": "1 250 000 so'm",
+    "title": "Aqlli robot-changyutgich Xiaomi Mi Robot Vacuum-Mop 2 Lite, nam va quruq tozalash",
+    "info": "Yuqori aniqlikdagi navigatsiya tizimi va kuchli so'rish quvvatiga ega. Smartfon orqali masofadan boshqarish imkoniyati mavjud.",
+    "quantity": 4,
+    "size": ["Standart"],
+    "coolor": "Oq"
+  },
+  {
+    "id": "3",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNWE0NXVZBIMarejCrxTB2K5OMji-6ZLOksw&s",
+    "price": "85 000 so'm",
+    "title": "Erkaklar uchun sport futbolkasi, paxtali, nafas oladigan mato",
+    "info": "Kundalik kiyish va sport bilan shug'ullanish uchun qulay. Sifatli matodan tikilgan, rangi yuvilganda o'chib ketmaydi.",
+    "quantity": 15,
+    "size": ["M", "L", "XL", "XXL"],
+    "coolor": "To'q ko'k"
+  },
+  {
+    "id": "4",
+    "image": "https://images.uzum.uz/cfogb47hgiov1qicessg/t_product_540_low.jpg",
+    "price": "450 000 so'm",
+    "title": "Simsiz quloqchinlar Anker Soundcore Life P2i, chuqur bas va tiniq ovoz",
+    "info": "Bir marta quvvatlash bilan 8 soatgacha, keys bilan esa 28 soatgacha ishlaydi. Tezkor quvvatlanish tizimiga ega.",
+    "quantity": 7,
+    "size": ["One Size"],
+    "coolor": "Qora"
+  },
+  {
+    "id": "5",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHL9JXWPyswuWOYkrgpUXr_IzxW7-9R9IUMQ&s",
+    "price": "320 000 so'm",
+    "title": "Oshxona uchun elektr go'shtqiymalgich, zanglamas po'latdan yasalgan pichoqlar",
+    "info": "Kuchli motor va ikki xil tezlik rejimi. Sabzavotlar va go'shtni bir zumda maydalash uchun qulay yordamchi.",
+    "quantity": 11,
+    "size": ["2 litr", "3 litr"],
+    "coolor": "Kumushrang"
+  }
+]}
